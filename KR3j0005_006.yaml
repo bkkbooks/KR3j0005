@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0005/chant/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 君人君人者舍法而以身治則誅賞豫奪從君心出矣然則受賞者雖當望多無窮受罰者雖當望輕無已君舍法而以心裁輕重則同功殊賞同罪殊罰矣怨之所由生也是以分馬者之用策分田者之用鉤非以鉤策為過於人智也所以去私塞怨也故曰大君任法而弗躬則事斷於法矣法之所加各以其分蒙其賞罰而無望於君也是以怨不生而上下和矣
+  hash: sha256:57f8031c498f8fec30ad10badbb872f84a19a9bad95ad93d9a55f8f5548f9291
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3j0005_CHANT_006-1a.1-h}
+metadata:
+  title: 慎子
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0005.xml
+hash: sha256:4a3e29493ab227584d4da353bdf72b47331e910ad61f8e6ec96198e1be01b290

@@ -1,0 +1,36 @@
+canonical_identifier: bkk:krp/KR3j0005/bkk/v1/markers/7
+seq: 7
+markers:
+  front: []
+  body:
+  - {type: xml-element, offset: 2, content: '', id: KR3j0005_CHANT_007-bkkxmlele1}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR3j0005_CHANT_007-1a.1}
+  - {type: 'tls:seg', offset: 2, content: '', id: KR3j0005_CHANT_007-1a.2}
+  - {type: punctuation, offset: 9, content: ，, id: KR3j0005_CHANT_007-bkkpn1}
+  - {type: 'tls:seg', offset: 9, content: '', id: KR3j0005_CHANT_007-1a.3}
+  - {type: punctuation, offset: 13, content: ，, id: KR3j0005_CHANT_007-bkkpn2}
+  - {type: 'tls:seg', offset: 13, content: '', id: KR3j0005_CHANT_007-1a.4}
+  - {type: punctuation, offset: 17, content: 。, id: KR3j0005_CHANT_007-bkkpn3}
+  - {type: 'tls:seg', offset: 17, content: '', id: KR3j0005_CHANT_007-1a.5}
+  - {type: punctuation, offset: 21, content: ，, id: KR3j0005_CHANT_007-bkkpn4}
+  - {type: 'tls:seg', offset: 21, content: '', id: KR3j0005_CHANT_007-1a.6}
+  - {type: punctuation, offset: 25, content: ；, id: KR3j0005_CHANT_007-bkkpn5}
+  - {type: 'tls:seg', offset: 25, content: '', id: KR3j0005_CHANT_007-1a.7}
+  - {type: punctuation, offset: 29, content: ，, id: KR3j0005_CHANT_007-bkkpn6}
+  - {type: 'tls:seg', offset: 29, content: '', id: KR3j0005_CHANT_007-1a.8}
+  - {type: punctuation, offset: 33, content: ；, id: KR3j0005_CHANT_007-bkkpn7}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR3j0005_CHANT_007-1a.9}
+  - {type: punctuation, offset: 37, content: ，, id: KR3j0005_CHANT_007-bkkpn8}
+  - {type: 'tls:seg', offset: 37, content: '', id: KR3j0005_CHANT_007-1a.10}
+  - {type: punctuation, offset: 41, content: 。, id: KR3j0005_CHANT_007-bkkpn9}
+  - {type: 'tls:seg', offset: 41, content: '', id: KR3j0005_CHANT_007-1a.11}
+  - {type: punctuation, offset: 45, content: ，, id: KR3j0005_CHANT_007-bkkpn10}
+  - {type: 'tls:seg', offset: 45, content: '', id: KR3j0005_CHANT_007-1a.12}
+  - {type: punctuation, offset: 49, content: ，, id: KR3j0005_CHANT_007-bkkpn11}
+  - {type: 'tls:seg', offset: 49, content: '', id: KR3j0005_CHANT_007-1a.13}
+  - {type: punctuation, offset: 53, content: ，, id: KR3j0005_CHANT_007-bkkpn12}
+  - {type: 'tls:seg', offset: 53, content: '', id: KR3j0005_CHANT_007-1a.14}
+  - {type: punctuation, offset: 57, content: 。, id: KR3j0005_CHANT_007-bkkpn13}
+  - {type: xml-element, offset: 57, content: '', id: KR3j0005_CHANT_007-bkkxmlele2}
+  back: []
+hash: sha256:32e9b546865fbe878bfeeec88c547ba47285ca2bdcfa31f31b9d5b17745ac52a

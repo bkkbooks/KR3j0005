@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0005/chant/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 君臣為人君者不多聽據法倚數以觀得失無法之言不聽於耳無法之勞不圖於功無勞之親不任於官官不私親法不遺愛上下無事唯法所在
+  hash: sha256:a3e36ae10edcb318053930d715f0918185761f2950743cc2226866b275bd355b
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3j0005_CHANT_007-1a.1-h}
+metadata:
+  title: 慎子
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0005.xml
+hash: sha256:209472c520867a6d13791f8d7634eb8160ab0145b28aa2553edfd59d72fc544b

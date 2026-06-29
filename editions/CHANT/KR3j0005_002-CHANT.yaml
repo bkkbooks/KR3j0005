@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0005/chant/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 因循天道因則大化則細因也者因人之情也人莫不自為也化而使之為我則莫可得而用矣是故先王見不受祿者不臣祿不厚者不與入難人不得其所以自為也則上不取用焉故用人之自為不用人之為我則莫不可得而用矣此之謂因
+  hash: sha256:2f7f13270daa0b8c4b0b41798eb331169eabc65042dbb1c7639741c0903b2d9a
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3j0005_CHANT_002-1a.1-h}
+metadata:
+  title: 慎子
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0005.xml
+hash: sha256:f3b02f640f595e5e200507f819ebfe392d25205f7b49bdfc8a2d52dae665d59e

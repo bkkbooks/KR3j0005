@@ -1,0 +1,127 @@
+canonical_identifier: bkk:krp/KR3j0005/v1
+canonical_location: https://kanripo.org/bkk/KR3j0005/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 慎子
+  identifiers:
+    krp: KR3j0005
+  tags:
+    tls-dates: dat05000
+    kr-categories: KR3j
+    tls-internal:
+    - tr-en
+    - swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0005.xml
+  edition:
+    short: bkk
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+- short: krp
+assets:
+  parts:
+  - {seq: 1, filename: KR3j0005_001.yaml, hash: 'sha256:5e2ee935c701b5b72c32089210edf3ff977fbd7249aac897d1fc3f2b816cdd41'}
+  - {seq: 2, filename: KR3j0005_002.yaml, hash: 'sha256:f3b02f640f595e5e200507f819ebfe392d25205f7b49bdfc8a2d52dae665d59e'}
+  - {seq: 3, filename: KR3j0005_003.yaml, hash: 'sha256:3c4e0e739dc790567da1bf7b424854713006a90f7d5456aa5c9c1cd843352676'}
+  - {seq: 4, filename: KR3j0005_004.yaml, hash: 'sha256:d2b502650b5e9ac31d7f8eef854bec4e49dc60926a174d9f02955150a07d64fc'}
+  - {seq: 5, filename: KR3j0005_005.yaml, hash: 'sha256:9220543fd720627c763ddf75093bfa849682371389733c2ab36867f2ca2f0eda'}
+  - {seq: 6, filename: KR3j0005_006.yaml, hash: 'sha256:4a3e29493ab227584d4da353bdf72b47331e910ad61f8e6ec96198e1be01b290'}
+  - {seq: 7, filename: KR3j0005_007.yaml, hash: 'sha256:209472c520867a6d13791f8d7634eb8160ab0145b28aa2553edfd59d72fc544b'}
+  - {seq: 8, filename: KR3j0005_008.yaml, hash: 'sha256:ab5281856838fbf7efd52472c5f904fc65a4fd598fbdb354aefe645c82faecfe'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3j0005_001.markers.yaml, hash: 'sha256:6d72dbfd7edeb8bc96f90ee63720bb95b999b8d1ca58b4900973429bc9268ec3'}
+  - {seq: 3, role: markers, filename: assets/KR3j0005_003.markers.yaml, hash: 'sha256:aea4aa38ea1d4f7c0130835c3500043553ccf83c908e18b529e519d29508ff38'}
+  - {seq: 4, role: markers, filename: assets/KR3j0005_004.markers.yaml, hash: 'sha256:148e5646f3df1c1fff03fb06414fc40c89c16c1e69c023f3b2efdcfbdc295ae3'}
+  - {seq: 6, role: markers, filename: assets/KR3j0005_006.markers.yaml, hash: 'sha256:0093900692978836fc05a5d053dc244a3b2c57bfb2497b20e2fe9f07241b3db4'}
+  - {seq: 8, role: markers, filename: assets/KR3j0005_008.markers.yaml, hash: 'sha256:d7f4a9b4a1b084f3b06351abdee4b46017c485ddb1dc3f5cd3b385570375ec9a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3j0005_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 773
+  label: 威德
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3j0005_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 95
+  label: 因循
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3j0005_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 348
+  label: 民雜
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3j0005_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 355
+  label: 知忠
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3j0005_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 135
+  label: 德立
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3j0005_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 140
+  label: 君人
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3j0005_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 57
+  label: 君臣
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3j0005_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 2678
+  label: 慎子逸文
+  type: section
+  level: 1
+hash: sha256:49460ad31a4f6bfafe150ad3ac408fb4a5b7c59f7d33a95fad6cb275bad92f02
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

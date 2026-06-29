@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR3j0005/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3j0005/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 慎子
+  date: '2015-09-11 03:55:24.379419'
+  source:
+    repository: kanripo
+    path: KR3j0005
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR3j0005_001-WYG.yaml, hash: 'sha256:65dc62fcf50d33b19ae9782711e67bd63508a5f7ce87e560f461f40de9179de9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3j0005_001-WYG.markers.yaml, hash: 'sha256:2774dcff54804e1b583bcaa29f7b83caac94fe0f4bb49fbbeced2f1a51c85ed0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:34b132ed224e7a960afb977285e920fc27ee01aebe5ebbe0fffd5cce3a00d758

@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR3j0005/krp/v1
+canonical_location: https://kanripo.org/bkk/KR3j0005/krp/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 慎子
+  date: '2015-09-11 03:55:24.379419'
+  source:
+    repository: kanripo
+    path: KR3j0005
+  base_edition: SBCK
+  edition:
+    short: krp
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR3j0005_001-krp.yaml, hash: 'sha256:adcb15c46b920e9a5d41fc0fb3975e3370693d5d0533bfaa48e563286f709c2b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3j0005_001-krp.markers.yaml, hash: 'sha256:f54572ad0cbd51541bb02e9f66da5f6b53886b756f92980a32d58a9c4401e6ff'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3j0005_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 16965
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:3cff014156e9d65f3fa7409fa8ab205ef27172774206ac1f4b29c5d312e1a7b8

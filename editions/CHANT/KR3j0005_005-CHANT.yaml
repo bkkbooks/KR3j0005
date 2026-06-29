@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0005/chant/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 德立立天子者不使諸侯疑焉立諸侯者不使大夫疑焉立正妻者不使疑焉立嫡子者不使庶孽疑焉疑則動兩則爭雜則相傷害在有與不在獨也故臣有兩位者國必亂臣兩位而國不亂者君在也恃君而不亂矣失君必亂子有兩位者家必亂子兩位而家不亂者父在也恃父而不亂矣失父必亂臣疑其君無不危之國孽疑其宗無不危之家
+  hash: sha256:24c431a3ac280de4875d3d020d0981a7452cd596e9a5a41e0289f5e4cdd44d56
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3j0005_CHANT_005-1a.1-h}
+metadata:
+  title: 慎子
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3j0005.xml
+hash: sha256:9220543fd720627c763ddf75093bfa849682371389733c2ab36867f2ca2f0eda
