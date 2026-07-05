@@ -26,20 +26,23 @@ editions:
 - short: krp
 assets:
   parts:
-  - {seq: 1, filename: KR3j0005_001.yaml, hash: 'sha256:5e2ee935c701b5b72c32089210edf3ff977fbd7249aac897d1fc3f2b816cdd41'}
+  - {seq: 1, filename: KR3j0005_001.yaml, hash: 'sha256:43748e3dad8db9c50ee4414ffc23ace9289825c269cdf5836bccee657abeee65'}
   - {seq: 2, filename: KR3j0005_002.yaml, hash: 'sha256:f3b02f640f595e5e200507f819ebfe392d25205f7b49bdfc8a2d52dae665d59e'}
-  - {seq: 3, filename: KR3j0005_003.yaml, hash: 'sha256:3c4e0e739dc790567da1bf7b424854713006a90f7d5456aa5c9c1cd843352676'}
-  - {seq: 4, filename: KR3j0005_004.yaml, hash: 'sha256:d2b502650b5e9ac31d7f8eef854bec4e49dc60926a174d9f02955150a07d64fc'}
+  - {seq: 3, filename: KR3j0005_003.yaml, hash: 'sha256:3c027a2adaface80baa7f3d5505b96abff577aae4f533c64d889cc8e6a06f341'}
+  - {seq: 4, filename: KR3j0005_004.yaml, hash: 'sha256:abb90709598aa87bc58f05a0b85d552bd87f3ff5d847c9e20f7a492a9c63546c'}
   - {seq: 5, filename: KR3j0005_005.yaml, hash: 'sha256:9220543fd720627c763ddf75093bfa849682371389733c2ab36867f2ca2f0eda'}
-  - {seq: 6, filename: KR3j0005_006.yaml, hash: 'sha256:4a3e29493ab227584d4da353bdf72b47331e910ad61f8e6ec96198e1be01b290'}
+  - {seq: 6, filename: KR3j0005_006.yaml, hash: 'sha256:9875b15d0d637cffbc9b310a9d7b5966e5aaef71c25c07d9cde602d497f2e6ce'}
   - {seq: 7, filename: KR3j0005_007.yaml, hash: 'sha256:209472c520867a6d13791f8d7634eb8160ab0145b28aa2553edfd59d72fc544b'}
-  - {seq: 8, filename: KR3j0005_008.yaml, hash: 'sha256:ab5281856838fbf7efd52472c5f904fc65a4fd598fbdb354aefe645c82faecfe'}
+  - {seq: 8, filename: KR3j0005_008.yaml, hash: 'sha256:fb97b265d4c82b052d29412954c771196383370b449b57fc408851cf1b824f4a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3j0005_001.markers.yaml, hash: 'sha256:6d72dbfd7edeb8bc96f90ee63720bb95b999b8d1ca58b4900973429bc9268ec3'}
-  - {seq: 3, role: markers, filename: assets/KR3j0005_003.markers.yaml, hash: 'sha256:aea4aa38ea1d4f7c0130835c3500043553ccf83c908e18b529e519d29508ff38'}
-  - {seq: 4, role: markers, filename: assets/KR3j0005_004.markers.yaml, hash: 'sha256:148e5646f3df1c1fff03fb06414fc40c89c16c1e69c023f3b2efdcfbdc295ae3'}
-  - {seq: 6, role: markers, filename: assets/KR3j0005_006.markers.yaml, hash: 'sha256:0093900692978836fc05a5d053dc244a3b2c57bfb2497b20e2fe9f07241b3db4'}
-  - {seq: 8, role: markers, filename: assets/KR3j0005_008.markers.yaml, hash: 'sha256:d7f4a9b4a1b084f3b06351abdee4b46017c485ddb1dc3f5cd3b385570375ec9a'}
+  - {seq: 1, role: markers, filename: assets/KR3j0005_001.markers.yaml, hash: 'sha256:464f488fbc1c45dfd7571d7b871d8c0b6000efe08785a3b2fd619f407a3ab705'}
+  - {seq: 2, role: markers, filename: assets/KR3j0005_002.markers.yaml, hash: 'sha256:7aaf3ade34724618bd5eb7f633acd6e58c7923faa30b3c656585aacb2f6c973b'}
+  - {seq: 3, role: markers, filename: assets/KR3j0005_003.markers.yaml, hash: 'sha256:7933ae2c8a8faea84a527268cea87460898608e09eaf56cc1e66ec514c638f5a'}
+  - {seq: 4, role: markers, filename: assets/KR3j0005_004.markers.yaml, hash: 'sha256:72553602f014b277357df7e5bcd2411ee74a46b15903518c7022ab96ca0e0fa4'}
+  - {seq: 5, role: markers, filename: assets/KR3j0005_005.markers.yaml, hash: 'sha256:a6f5f59bb9cb3ab2664ea5c42fc04b402381c9fac3020a410f94d85c9b6edcbc'}
+  - {seq: 6, role: markers, filename: assets/KR3j0005_006.markers.yaml, hash: 'sha256:5e2f3e0a2bf974dbb044d59ecf9e6f7c81978a81653f6f2c8132839ce4ca96a2'}
+  - {seq: 7, role: markers, filename: assets/KR3j0005_007.markers.yaml, hash: 'sha256:32e9b546865fbe878bfeeec88c547ba47285ca2bdcfa31f31b9d5b17745ac52a'}
+  - {seq: 8, role: markers, filename: assets/KR3j0005_008.markers.yaml, hash: 'sha256:7dd69203f1e089d1504a6e9e5fc3cffe2f6b8cb4a13509cd477c0ccbd7d6b3e1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -121,7 +124,4 @@ table_of_contents:
   label: 慎子逸文
   type: section
   level: 1
-hash: sha256:49460ad31a4f6bfafe150ad3ac408fb4a5b7c59f7d33a95fad6cb275bad92f02
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:61c70fd2a06a5477e10ab622435795286bbef2418ababe68a2cbf38324fc0a22
